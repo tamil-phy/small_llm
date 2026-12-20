@@ -1,0 +1,17 @@
+# Environment for the whole book. Matches what is installed on the JarvisLabs VM
+# (Ubuntu 22.04, Python 3.12, NVIDIA L4 24 GB, CUDA build cu132).
+torch==2.16.0
+transformers==5.27.1
+datasets==5.2.0
+accelerate==1.16.0
+peft==0.22.0
+evaluate==0.4.6
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+optuna==5.1.0
+bitsandbytes==0.51.0
+rouge-score==0.1.2
+tqdm==4.70.2
