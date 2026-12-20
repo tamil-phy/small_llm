@@ -1,0 +1,15 @@
+# Allowlist: only code is pushed. Everything is ignored unless un-ignored below.
+/*
+!/.gitignore
+!/requirements.txt
+
+# Chapter folders: only their code/ subfolder, and in it only .py and .ipynb
+!/ch*/
+/ch*/*
+!/ch*/code/
+/ch*/code/**
+!/ch*/code/**/
+!/ch*/code/**/*.py
+!/ch*/code/**/*.ipynb
+__pycache__/
+.ipynb_checkpoints/
